@@ -1,0 +1,7 @@
+{
+  "name": "MedLink CLS - Hệ thống Chỉ định & Điều phối Cận lâm sàng",
+  "description": "Ứng dụng quản lý quy trình từ Bác sĩ gửi chỉ định CLS (CLVT, MRI, Nội soi) đến Khoa CĐHA tiếp nhận và sắp xếp lịch thực hiện, giúp tối ưu hóa quy trình bệnh viện.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
